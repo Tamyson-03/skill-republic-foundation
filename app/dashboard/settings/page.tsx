@@ -1,0 +1,4 @@
+import { redirect } from 'next/navigation';
+import { getCurrentUser } from '@/lib/auth/current-user';
+import { LogoutButton } from '@/components/logout-button';
+export default async function SettingsPage(){const user=await getCurrentUser();if(!user)redirect('/login');return <><section className="welcome-panel"><div><h1>Settings</h1><p>Account information and session controls available for your account.</p></div></section><section className="member-panel settings-panel"><div className="panel-heading"><h2>Account</h2></div><dl><dt>Signed-in email</dt><dd>{user.email}</dd><dt>Account type</dt><dd>{user.isDemo?'Development demo account':'Skill Republic account'}</dd></dl><div className="settings-action"><div><h3>Sign out</h3><p>End this session on this device.</p></div><LogoutButton/></div></section></>}

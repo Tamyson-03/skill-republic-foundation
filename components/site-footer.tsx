@@ -1,0 +1,5 @@
+import Image from 'next/image';
+import Link from 'next/link';
+export function SiteFooter() {
+  return <footer className="public-footer"><div className="footer-main"><div className="footer-about"><Image src="/images/skill-republic-logo.jpg" alt="Skill Republic" width={1024} height={1024} /><p>Skill Republic, powered by Book City International. Connecting people to skills, learning opportunities, and professional talent.</p></div><div><h3>Platform</h3><Link href="/">Home</Link><Link href="/learn-a-skill">Learn a Skill</Link><Link href="/hire-a-talent">Hire a Talent</Link><Link href="/login">Login</Link></div><div><h3>Contact</h3><p>Contact details will be published here.</p><p>Powered by Book City International</p></div><div><h3>Connect</h3><p>Social channels coming soon</p><p>WhatsApp contact is shown on Learn a Skill when configured.</p></div></div><div className="footer-bottom"><span>© 2026 Skill Republic. All rights reserved.</span><span>Powered by Book City International</span></div></footer>;
+}
