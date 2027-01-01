@@ -3,13 +3,13 @@
 Skill Republic is powered by Book City International and serves two purposes: **Learn a Skill** and **Hire a Skill**. The site contains the public homepage, login, protected dashboard, and introductory pillar pages. No course enrolment or professional directory actions are implemented yet.
 
 ## Run locally
-Node.js 20+ and npm are required.
+Node.js 20.9 or newer and npm are required (Next.js 16 requires Node.js >=20.9).
 
 ```sh
 npm install
 cp .env.example .env.local
 ```
-The example enables the development demo login. If you already have `.env.local`, make sure it includes `DEMO_AUTH_ENABLED=true` (an existing `.env.local` overrides the example). Restart the dev server after changing environment values, then start:
+The example keeps demo login disabled by default. For local-only demo login, set `DEMO_AUTH_ENABLED=true` in `.env.local`; if you already have `.env.local`, make sure it includes that setting (an existing `.env.local` overrides the example). Restart the dev server after changing environment values, then start:
 
 ```sh
 npm run dev
